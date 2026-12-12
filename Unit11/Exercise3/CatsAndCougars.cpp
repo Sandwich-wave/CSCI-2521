@@ -39,11 +39,12 @@ void CatsAndCougars::count(string lword, string rword)
 
 }
 
-/*
-TODO: The reset function should only set the cats and cougars
-class member variables to 0.
-*/
+
+/**
+ * @brief Sets the cats and cougars class member variables to 0.
+ */
 void CatsAndCougars::reset()
 {
-
+    this->cats = 0;
+    this->cougars = 0;
 }
