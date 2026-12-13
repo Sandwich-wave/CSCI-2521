@@ -18,13 +18,12 @@ int CatsAndCougars::getCats()
 	return this->cats;
 }
 
-/*
-TODO: the getCougars getter/accessor function only returns
-the value of the cougars class member variable.
-*/
+/**
+ * @brief Returns the value of the cougars class member variable.
+ */
 int CatsAndCougars::getCougars()
 {
-    return 0;
+    return this->cougars;
 }
 
 /*
