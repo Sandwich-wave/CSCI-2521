@@ -1,10 +1,8 @@
 #include "CatsAndCougars.h"
 
-/*
-TODO: the constructor should call the reset function.
-The reset function will set both the cats and cougars
-class member variables to 0.
-*/
+/**
+ * @brief Calls the reset() function
+ */
 CatsAndCougars::CatsAndCougars()
 {
     reset();
