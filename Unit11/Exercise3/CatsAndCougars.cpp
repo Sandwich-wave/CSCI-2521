@@ -7,16 +7,15 @@ class member variables to 0.
 */
 CatsAndCougars::CatsAndCougars()
 {
-
+    reset();
 }
 
-/*
-TODO: the getCats getter/accessor function only returns
-the value of the cats class member variable.
-*/
+/**
+ * @brief Returns the value of the cats class member variable.
+ */
 int CatsAndCougars::getCats()
 {
-	return 0;
+	return this->cats;
 }
 
 /*
