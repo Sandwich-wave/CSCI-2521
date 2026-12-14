@@ -24,14 +24,36 @@ int CatsAndCougars::getCougars()
     return this->cougars;
 }
 
-/*
-TODO: the count function will implement the logic to count
-cats and cougars. Ensure the reset function is called first.
-By callin the reset function, the count function ensures
-the cats and cougars class member variables are reset to 0.
-*/
+/**
+ * @brief Iterates through input and answer. If correct character is found: it diserns if it was at its correct
+ *        location.
+ * @param lword Answer word.
+ * @param rword User guess of answer word.
+ */
 void CatsAndCougars::count(string lword, string rword)
 {
+    reset();
+
+    for (char c: lword)
+    {
+        int count = 0;
+
+        for (char d: rword)
+        {
+            if (c == d)
+            {
+                if (count == 0)
+                {
+                    this->cats++;
+                    continue;
+                }
+
+                this->cougars++;
+
+            }
+            count++;
+        }
+    }
 
 }
 
