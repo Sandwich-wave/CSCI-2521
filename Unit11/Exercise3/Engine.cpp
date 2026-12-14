@@ -12,6 +12,12 @@ TODO: deallocate any pointers used by this class
 */
 Engine::~Engine()
 {
+    delete catsAndCougars;
+    catsAndCougars = nullptr;
+    delete validation;
+    validation = nullptr;
+    delete wordGenerator;
+    wordGenerator = nullptr;
 
 }
 
