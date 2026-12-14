@@ -17,7 +17,7 @@ Engine::~Engine()
 
 void Engine::play()
 {
-	// TODO: call the Instructions static print function
+    Instructions::print();
 
 	do
 	{
