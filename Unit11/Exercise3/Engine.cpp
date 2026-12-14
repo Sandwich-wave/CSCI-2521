@@ -7,9 +7,7 @@ Engine::Engine()
 	wordGenerator = new WordGenerator(IS_DEBUG);
 }
 
-/*
-TODO: deallocate any pointers used by this class
-*/
+
 Engine::~Engine()
 {
     delete catsAndCougars;
@@ -23,6 +21,7 @@ Engine::~Engine()
 
 void Engine::play()
 {
+    // Prints game instructions to user
     Instructions::print();
 
 	do
@@ -47,9 +46,13 @@ void Engine::play()
 		}
 
 		/*
-		TODO: interrogate the winner bool variable. If the player is not a winner, call
-		the playerLoses function to output the losing message.
+		// Interrogates the winner bool variable. Calls the playerLoses function to output the losing message.
 		*/
+	    if (winner == false)
+	    {
+	        playerLoses();
+	    }
+
 
 	} while (playAgain());
 }
