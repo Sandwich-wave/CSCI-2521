@@ -34,6 +34,8 @@ void CatsAndCougars::count(string lword, string rword)
 {
     reset();
 
+    int i = 0;
+
     for (char c: lword)
     {
         int count = 0;
@@ -42,17 +44,18 @@ void CatsAndCougars::count(string lword, string rword)
         {
             if (c == d)
             {
-                if (count == 0)
+                if (i == count)
                 {
                     this->cats++;
-                    continue;
                 }
-
-                this->cougars++;
-
+                else
+                {
+                    this->cougars++;
+                }
             }
             count++;
         }
+        i++;
     }
 
 }
